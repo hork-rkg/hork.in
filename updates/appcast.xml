@@ -3,6 +3,16 @@
     <channel>
         <title>HORK</title>
         <item>
+            <title>1.0 (33)</title>
+            <pubDate>Sat, 19 Dec 2026 03:46:07 +0530</pubDate>
+            <link>https://hork.in/</link>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://hork.in/updates/HORK-1.0-33.md</sparkle:releaseNotesLink>
+            <enclosure url="https://hork.in/updates/HORK-1.0-33.zip" length="19889340" type="application/octet-stream" sparkle:edSignature="wvPNAxSnbHavBrb9m6wG/WmpDXTcfKJAwng7ne0JxzuHK24un8vVPPdhnGqbqmUFRfPJ/qYtouSewDWL8Cz6Aw=="/>
+        </item>
+        <item>
             <title>1.0 (31)</title>
             <pubDate>Thu, 15 Oct 2026 03:27:07 +0530</pubDate>
             <link>https://hork.in/</link>
